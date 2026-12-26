@@ -55,4 +55,4 @@
 5.未配置订阅消息模板 ID 时下单会静默跳过订阅授权，不会报错也不伪造下发；配置 SUBSCRIBE_TEMPLATE_ID 后由 subscribe 云函数下发到店自提提醒。
 6. 管理端与商家端默认严格白名单鉴权：需先用 adminInit 的 grantRole 登记 openid 与角色，否则返回 NEED_ROLE；演示授权模式 DEMO_AUTH_ENABLED 请勿开启，以免掩盖工程严谨性。
 7. 微信生态能力受小程序账号资质与后台开关限制（真实支付、订阅消息、getLocation、客服消息、小程序码），代码链路已全部接通并做了明确标注的本地兜底。
-<img width="393" height="390" alt="邻里优选-体验版二维码（1月2日前有效）" src="https://github.com/user-attachments/assets/b1649b40-550c-45aa-ba48-397edbfc6b53" />
+<img width="393" height="390" alt="邻里优选-体验版二维码（1月2日前有效）" src="https://github.com/user-attachments/assets/ddd0cf08-ce79-42fc-a87a-88d28ee8520b" />
